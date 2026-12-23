@@ -1,0 +1,6 @@
+{
+  "name": "Chai & Pour",
+  "description": "A cozy cafe and tea stall 2D color sorting puzzle game with animated glass cups, layered drinks, touch controls, and Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
